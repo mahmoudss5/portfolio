@@ -552,11 +552,27 @@ h2 {
 
 .project-card .project-description { font-size: .96rem; }
 
-.project-card .stack {
-  flex: 1;
-  align-content: flex-start;
-  margin-bottom: 12px;
+.project-highlights {
+  align-self: stretch;
+  margin-block: 23px 12px;
 }
+
+.project-highlights h4 {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font: 500 .71rem/1.45 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.project-highlights dl > div {
+  padding-block: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.project-highlights dt { font-size: .88rem; font-weight: 700; }
+.project-highlights dd { margin-top: 4px; color: var(--muted); font-size: .875rem; line-height: 1.55; }
+.project-card .text-link { margin-top: auto; }
 
 .experience {
   display: grid;

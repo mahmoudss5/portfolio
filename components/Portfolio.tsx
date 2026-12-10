@@ -121,6 +121,17 @@ function ProjectCard({ project, diagram }: { project: SupportingProject; diagram
         <h3>{project.title}</h3>
         <p className="project-description">{project.description}</p>
         <Stack items={project.stack} />
+        <div className="project-highlights">
+          <h4>Engineering details</h4>
+          <dl>
+            {project.highlights.map(({ title, description }) => (
+              <div key={title}>
+                <dt>{title}</dt>
+                <dd>{description}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
         <a className="text-link" href={project.repository} target="_blank" rel="noreferrer" aria-label={`${project.title} on GitHub`}>
           Source code <ArrowUpRight size={15} aria-hidden="true" />
         </a>
@@ -240,8 +251,9 @@ function Community() {
         <h2 id="community-title">ICPC Helwan<span>.</span></h2>
         <p className="community-role">President · Head of Mentors · Technical Mentor</p>
         <p className="community-description">
-          I lead mentor teams, plan the training curriculum, and coach teams for ECPC. I teach graph
-          algorithms, dynamic programming, and advanced data structures.
+          I’ve coached <strong>more than 8 teams</strong> and prepared them for the Egyptian Collegiate
+          Programming Contest (ECPC). I also lead mentor teams, plan the training curriculum, and
+          teach graph algorithms, dynamic programming, and advanced data structures.
         </p>
       </div>
       <dl id="competitive" className="community-stats">
